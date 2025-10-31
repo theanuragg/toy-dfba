@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "license": "MIT",
   "scripts": {
-    "build": "anchor build",
+    "build": "node init && anchor build",
     "test": "anchor test",
     "deploy": "anchor deploy",
-    "start:backend": "cd backend && npm run dev",
-    "start:frontend": "cd frontend && npm start",
-    "start:all": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "node init && cd backend && npm run dev",
+    "start:frontend": "node init && cd frontend && npm start",
+    "start:all": "node init && concurrently \"npm run start:backend\" \"npm run start:frontend\"",
     "init": "ts-node scripts/initialize.ts",
     "demo": "ts-node scripts/demo.ts",
     "delegate": "ts-node scripts/delegate.ts"
